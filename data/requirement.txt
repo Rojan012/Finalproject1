@@ -1,0 +1,24 @@
+import io, json, hashlib, shutil
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import torch
+import torch.nn as nn
+from PIL import Image, ImageOps
+from IPython.display import display
+from huggingface_hub import hf_hub_download
+import safetensors.torch
+from transformers import ViTImageProcessor, ViTForImageClassification
+from sklearn.metrics import (balanced_accuracy_score, classification_report, ConfusionMatrixDisplay,
+                             roc_auc_score, roc_curve)
+transformers==5.24.1
+datasets==5.0.1
+torch==2.14.1+cu130
+pillow==13.0.0
+pandas==2.2.3
+numpy==2.4.6
+matplotlib==3.10.0
+seaborn==0.13.2
+scikit-learn==1.6.1
