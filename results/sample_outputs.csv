@@ -1,0 +1,11 @@
+image_index,true_label,predicted_label,correct
+0,Real,Real,True
+1,Real,Real,True
+2,Fake,Fake,True
+3,Real,Real,True
+4,Real,Fake,False
+5,Real,Real,True
+6,Real,Real,True
+7,Fake,Fake,True
+8,Fake,Fake,True
+9,Real,Real,True
